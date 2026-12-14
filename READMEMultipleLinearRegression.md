@@ -54,11 +54,5 @@ The model is evaluated using:
 ## Result
 Successfully implemented Multiple Linear Regression using Python. The model predicts the dependent variable using three independent variables and visualizes the relationship through different graphs.
 
-## How to Run
-1. Open Google Colab.
-2. Upload or open the notebook.
-3. Run all code cells sequentially.
-4. Observe the regression equation, evaluation metrics and generated graphs.
-
 ## Conclusion
 Multiple Linear Regression helps understand the relationship between multiple independent variables and a dependent variable. The implementation demonstrates model training, prediction, evaluation and data visualization using Python.
